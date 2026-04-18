@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dxr5tjcjq4j7u"]
+
+[ext_resource type="PackedScene" uid="uid://c4u6w24pvpmpq" path="res://entities/player.tscn" id="1_e2knd"]
+[ext_resource type="TileSet" uid="uid://ctm3osv0avbqy" path="res://tiles/terraint.tres" id="2_2xpkg"]
+[ext_resource type="Texture2D" uid="uid://cv2v0gdn8s2ve" path="res://sprites/city night/parallaxcitywater.png" id="3_gbfvw"]
+[ext_resource type="Texture2D" uid="uid://c0qqdcropoc2o" path="res://sprites/city night/parallaxcitysky.png" id="4_wqnte"]
+[ext_resource type="Texture2D" uid="uid://ccdye41vcryfp" path="res://sprites/city night/parallaxcitybackgroundmountain2.png" id="5_jo4av"]
+[ext_resource type="Texture2D" uid="uid://dsk3eq0f6gtu1" path="res://sprites/city night/parallaxcitybackgroundmountain.png" id="6_jxvlp"]
+[ext_resource type="Texture2D" uid="uid://vcqvn2cydnkj" path="res://sprites/city night/parallaxcityfront.png" id="7_gwku7"]
+[ext_resource type="Texture2D" uid="uid://dl3vtnxrr0owl" path="res://sprites/city night/parallaxcitybuildings.png" id="8_64es3"]
+[ext_resource type="Texture2D" uid="uid://b5mmhi8eumh24" path="res://sprites/city night/parallaxcitywaterreflexion.png" id="9_kmspj"]
+
+[node name="Forest" type="Node2D" unique_id=776679186]
+
+[node name="Player" parent="." unique_id=2143018528 instance=ExtResource("1_e2knd")]
+position = Vector2(519, -340)
+
+[node name="Terrain" type="TileMapLayer" parent="." unique_id=1480436277]
+tile_set = ExtResource("2_2xpkg")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1536421807]
+
+[node name="6" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1779696848]
+motion_mirroring = Vector2(3800, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/6" unique_id=1676201285]
+texture_repeat = 2
+texture = ExtResource("3_gbfvw")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3800, 1200)
+
+[node name="5" type="ParallaxLayer" parent="ParallaxBackground" unique_id=400272413]
+texture_repeat = 2
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(3800, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/5" unique_id=557137458]
+texture_repeat = 2
+texture = ExtResource("4_wqnte")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3800, 1200)
+
+[node name="4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1431160095]
+texture_repeat = 2
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(3800, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/4" unique_id=1207050179]
+texture_repeat = 2
+texture = ExtResource("5_jo4av")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3800, 1200)
+
+[node name="3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1378532505]
+texture_repeat = 2
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(3800, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/3" unique_id=1886982116]
+texture_repeat = 2
+texture = ExtResource("6_jxvlp")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3800, 1200)
+
+[node name="2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=310003821]
+texture_repeat = 2
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(3800, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/2" unique_id=1282498160]
+texture_repeat = 2
+texture = ExtResource("7_gwku7")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3800, 1200)
+
+[node name="1" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1752645443]
+texture_repeat = 2
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(3800, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/1" unique_id=382763387]
+texture_repeat = 2
+texture = ExtResource("8_64es3")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3800, 1200)
+
+[node name="0" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1235242947]
+texture_repeat = 2
+motion_scale = Vector2(1.5, 1.5)
+motion_mirroring = Vector2(3800, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/0" unique_id=1127984599]
+texture_repeat = 2
+texture = ExtResource("9_kmspj")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3800, 1200)
